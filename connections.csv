@@ -1,0 +1,12 @@
+"Donor (gold face, arc below, from left)","Body (sensor facing you, arc below, from left)",Connected to,Interpreted role
+M1,11,Open,Unused
+M2,10,F9,Function unknown
+M3,9,F8,Clock
+M4,8,F7,Bidirectional data
+M5,7,F6,Lens to body ACK
+M6,6,F5,Body to lens ACK
+M7,5,F4,Switched logic
+M8,4,M10,Lens detect jumper
+M9,3,Open,Unused
+M10,2,F2,Ground; F3 common
+M11,1,F1,Lens supply
