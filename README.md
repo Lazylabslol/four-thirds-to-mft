@@ -1,10 +1,21 @@
-# A passive Four Thirds lens conversion for the Panasonic GH4
+# A passive Four Thirds lens conversion for Micro Four Thirds cameras
 
-I wired an **Olympus ZUIKO DIGITAL ED 14–42mm f/3.5–5.6** directly to a Micro Four Thirds donor contact strip. My GH4 recognizes the lens, autofocuses, responds to the electronic manual focus ring and controls the aperture. The finished conversion uses eight wires and one jumper. The camera supplies power and handles communication.
+I wired an **Olympus ZUIKO DIGITAL ED 14–42mm f/3.5–5.6** directly to a Micro Four Thirds donor contact strip. The finished conversion uses eight wires and one jumper. The camera supplies power and handles communication.
 
-This is the original **Four Thirds** DSLR lens. The similarly named **M.Zuiko** zoom is already a Micro Four Thirds lens. This guide covers the electrical work on one camera and lens pair. It does not include a printable mount or establish compatibility with other equipment.
+This is the original **Four Thirds** DSLR lens. The similarly named **M.Zuiko** zoom is already a Micro Four Thirds lens. This guide covers the wiring only. It does not include a printable mount.
 
 **[Printable two-page guide](GH4-FT-guide.pdf) · [Contact photos](contacts.png) · [Wiring diagram](wiring.png) · [Connection list](connections.csv)**
+
+## Tested cameras
+
+I tested the same converted lens on both bodies.
+
+| Camera | Lens recognition | Electronic manual focus | Aperture control | Autofocus |
+| --- | --- | --- | --- | --- |
+| Panasonic Lumix GH4 | Works | Works | Works | Works |
+| Olympus OM-D E-M10 Mark IV | Works | Works | Works | Unavailable with Four Thirds lenses |
+
+**E-M10 Mark IV:** Use manual focus. The [Olympus instruction manual, page 155](https://download.omsystem.com/pages/inst/em10m4/manual_em10m4_ENU.pdf#page=155) lists adapted Four Thirds lenses as manual-focus only. The focus ring works electronically. No wiring change is needed.
 
 ## Identify the contacts first
 
@@ -37,7 +48,7 @@ Work with the lens off the camera and disconnected from all power. An incorrect 
 
 ## What the test establishes
 
-The four functions above worked in this build. The signal names are interpretations based on measurements and published work. I haven't established the exact electrical role of M2/F9, characterized every GH4 pin, or tested continuous AF performance, other bodies or other lenses. A Raspberry Pi was used for separate bench experiments only. No external supply or controller connects to the finished adapter.
+These results cover one lens on the two bodies listed above. I haven't tested continuous AF performance or other lenses. The signal names are interpretations based on measurements and published work. The exact electrical role of M2/F9 remains unknown. A Raspberry Pi was used for separate bench experiments only. No external supply or controller connects to the finished adapter.
 
 ## References and credits
 
